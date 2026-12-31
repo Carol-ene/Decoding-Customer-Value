@@ -47,6 +47,7 @@ Customer Value Score = 60% purchase amount + 40% number of previous purchases. C
 ## Project Files
 - `cleaned dataset for sql.csv`: cleaned data
 - `visualization.ipynb`: charts and exploratory analysis
+- `segmentation_queries.sql`: SQL queries, ready to run
 - `Segmentation Queries.docx`: SQL queries and results
 - `Customer Value Project Dashboard Power BI.pbix`: dashboard
 - `Executive Summary.docx`: findings and recommendations
