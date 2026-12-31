@@ -45,6 +45,8 @@ Customer Value Score = 60% purchase amount + 40% number of previous purchases. C
 - The data is a single snapshot without purchase dates, so it cannot measure retention over time or prove cause and effect.
 
 ## Project Files
+- `raw dataset.csv`: original data
+- `data_cleaning.ipynb`: data cleaning and customer scoring
 - `cleaned dataset for sql.csv`: cleaned data
 - `visualization.ipynb`: charts and exploratory analysis
 - `segmentation_queries.sql`: SQL queries, ready to run
